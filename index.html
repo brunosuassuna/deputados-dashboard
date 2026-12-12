@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cota parlamentar em dados</title>
+<meta name="description" content="Como os deputados federais usam a cota parlamentar desde 2023: categorias, fornecedores e comparação entre mandatos. Dados abertos da Câmara.">
+<meta property="og:title" content="Cota parlamentar em dados">
+<meta property="og:description" content="Com o que os deputados federais gastam? Dados abertos da Câmara, modelados em SQL.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><div>
+  <h1>🏛️ Cota parlamentar em dados</h1>
+  <p>Com o que os deputados federais gastam, na legislatura iniciada em 2023.</p>
+  <p id="status" role="status">Carregando os dados…</p>
+</div></header>
+<nav><div id="abas"></div></nav>
+<main>
+  <div class="barra" id="filtros"></div>
+  <div id="pagina"></div>
+  <p class="nota">Fonte: Dados Abertos da Câmara dos Deputados (CEAP). A cota é um direito previsto em norma e o limite muda de estado para estado: gastar mais não indica irregularidade.</p>
+</main>
+<div class="dica" id="dica"></div>
+<script src="js/util.js"></script>
+<script src="js/dados.js"></script>
+<script src="js/paginas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
